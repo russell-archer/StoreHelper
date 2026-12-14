@@ -21,6 +21,7 @@ let package = Package(
         .target(
             name: "StoreHelper",
             dependencies: [.product(name: "OrderedCollections", package: "swift-collections")],
-            resources: [.process("Resources")])
+            resources: [.process("Resources")]),
+        .testTarget(name: "StoreHelperTests", dependencies: ["StoreHelper"])
     ]
 )
