@@ -1,0 +1,29 @@
+{
+  "configurations" : [
+    {
+      "id" : "E9419C65-9594-4EBF-9998-D2FF98DA47D1",
+      "name" : "Serial StoreKit configuration",
+      "options" : { }
+    }
+  ],
+  "defaultOptions" : {
+    "testTimeoutsEnabled" : true,
+    "storeKitConfiguration" : "../Configuration/SampleProducts.storekit",
+    "defaultTestExecutionTimeAllowance" : 60,
+    "maximumTestExecutionTimeAllowance" : 120,
+    "environmentVariableEntries" : [
+      { "key" : "STOREHELPER_HOSTED_TEST", "value" : "1" }
+    ]
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:HostConsumer.xcodeproj",
+        "identifier" : "A00000000000000000000042",
+        "name" : "HostConsumerTests"
+      }
+    }
+  ],
+  "version" : 1
+}
